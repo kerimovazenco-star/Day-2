@@ -1,0 +1,15 @@
+# FBI Agent Taktiki Hesablama Aləti
+print("--- FBI BALLİSTİK ANALİZ SİSTEMİ ---")
+
+mesafe = float(input("Hədəfə olan məsafəni daxil et (metr): "))
+suret = float(input("Güllənin sürətini daxil et (m/s): "))
+
+# Zaman = Məsafə / Sürət
+zaman = mesafe / suret
+
+print(f"Güllənin hədəfə çatma vaxtı: {zaman:.4f} saniyə")
+
+if zaman < 0.1:
+    print("Vəziyyət: Çox yaxın məsafə! Dərhal reaksiya verilməlidir.")
+else:
+    print("Vəziyyət: Uzaq məsafə. Külək faktorunu nəzərə alın.")
